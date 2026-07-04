@@ -1,0 +1,10 @@
+# Streamlit configuration for the RAG PDF Chatbot demo.
+[server]
+# Disable the file watcher: we don't need hot-reload for the demo, and it
+# otherwise tries to introspect every transformers submodule (which prints
+# noisy, harmless torchvision import warnings).
+fileWatcherType = "none"
+headless = true
+
+[browser]
+gatherUsageStats = false

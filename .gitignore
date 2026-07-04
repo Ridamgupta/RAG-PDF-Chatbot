@@ -1,0 +1,24 @@
+# --- Data (large; regenerate with the scripts) ---
+data/pdfs/
+data/index/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# --- Model / HF caches (downloaded on first run) ---
+.cache/
+*.onnx
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Generated / temp ---
+_preview/
+*.part

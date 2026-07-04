@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is the bias-variance tradeoff?",
+    "expected_doc": "introduction_to_statistical_learning"
+  },
+  {
+    "question": "Explain what a Markov decision process is.",
+    "expected_doc": "reinforcement_learning_sutton_barto"
+  },
+  {
+    "question": "What is gradient descent and how does it work?",
+    "expected_doc": "mathematics_for_machine_learning"
+  },
+  {
+    "question": "Define entropy in information theory.",
+    "expected_doc": "information_theory_inference_mackay"
+  },
+  {
+    "question": "What is a convex function?",
+    "expected_doc": "convex_optimization_boyd"
+  },
+  {
+    "question": "What is the VC dimension?",
+    "expected_doc": "understanding_machine_learning"
+  },
+  {
+    "question": "How does a convolutional neural network work?",
+    "expected_doc": "dive_into_deep_learning"
+  },
+  {
+    "question": "What is a Gaussian process?",
+    "expected_doc": "gaussian_processes_rasmussen_williams"
+  },
+  {
+    "question": "What are word embeddings in natural language processing?",
+    "expected_doc": "speech_and_language_processing"
+  },
+  {
+    "question": "Explain the expectation maximization algorithm.",
+    "expected_doc": "bishop_pattern_recognition_ml"
+  },
+  {
+    "question": "What is cross-validation used for?",
+    "expected_doc": "introduction_to_statistical_learning"
+  },
+  {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "expected_doc": ""
+  }
+]

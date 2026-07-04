@@ -1,0 +1,14 @@
+# Normalise text files, but never touch binaries.
+* text=auto
+
+# Treat these as binary (no line-ending conversion).
+*.pdf binary
+*.png binary
+*.jpg binary
+*.onnx binary
+*.pkl binary
+*.index binary
+
+# Language hints for GitHub
+*.py text diff=python
+*.md text
